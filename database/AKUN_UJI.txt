@@ -1,0 +1,3 @@
+Akun uji lokal (jangan dipakai di produksi):
+admin / Admin#123
+user  / User#123
